@@ -1,0 +1,51 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+htmlcov/
+.coverage
+.pytest_cache/
+.mypy_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Database dumps
+*.sql
+*.dump
+*.sqlite3
+backups/
+
+# Docker (avoid recursive COPY)
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Docs not needed at runtime
+docs/
+*.md
+LICENSE
+
+# Logs
+*.log
+celerybeat-schedule
+celerybeat.pid

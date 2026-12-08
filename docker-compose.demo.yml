@@ -1,0 +1,20 @@
+###############################################################################
+# Demo overlay — seeds the crushing-plant dataset on first boot.
+#
+# Usage:
+#   docker compose -f docker-compose.yml -f docker-compose.demo.yml up
+#
+# After the first boot the seed is idempotent, so re-running is safe.
+# To reset: docker compose exec backend python manage.py seed_chancado_demo --reset
+###############################################################################
+
+services:
+  backend:
+    command: >
+      sh -c "python manage.py migrate --noinput &&
+             python manage.py seed_chancado_demo &&
+             gunicorn sentinel_cmms.wsgi:application
+               --bind 0.0.0.0:8000
+               --workers 3
+               --timeout 120
+               --access-logfile -"

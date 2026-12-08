@@ -1,0 +1,36 @@
+{
+  "name": "sentinel-cmms-demo-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright demo automation that loads a complete Minera Andina Demo maintenance plan into Sentinel CMMS, recording a video for client presentations.",
+  "scripts": {
+    "install:browsers": "playwright install chromium",
+    "demo": "tsx main.ts",
+    "demo:local": "SENTINEL_URL=http://localhost:9000 tsx main.ts",
+    "demo:wizard": "tsx scripts/01-wizard-tenant.ts",
+    "demo:equipment": "tsx scripts/02-equipment.ts",
+    "demo:plans": "tsx scripts/03-plans.ts",
+    "demo:procedure": "tsx scripts/04-procedure.ts",
+    "demo:lubrication": "tsx scripts/05-lubrication.ts",
+    "demo:manual": "tsx scripts/manual/run-all.ts",
+    "demo:manual:preflight": "tsx scripts/manual/preflight.ts",
+    "demo:manual:super": "tsx scripts/manual/superintendent.ts",
+    "demo:manual:tech": "tsx scripts/manual/technician.ts",
+    "demo:manual:verify": "tsx scripts/manual/verify.ts",
+    "onboarding": "tsx scripts/onboarding/run-all.ts",
+    "onboarding:preflight": "tsx scripts/onboarding/preflight.ts",
+    "onboarding:v1": "tsx scripts/onboarding/v1-setup.ts",
+    "onboarding:v2": "tsx scripts/onboarding/v2-assets.ts",
+    "onboarding:v3": "tsx scripts/onboarding/v3-plans.ts",
+    "onboarding:v4": "tsx scripts/onboarding/v4-work-orders.ts",
+    "onboarding:v5": "tsx scripts/onboarding/v5-tech-daily.ts",
+    "onboarding:typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0",
+    "@types/node": "^20.11.0",
+    "playwright": "^1.47.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}

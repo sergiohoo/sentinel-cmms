@@ -1,0 +1,76 @@
+/* Sentinel CMMS - Global responsive styles */
+
+/* Industrial touch targets: 48x48px minimum */
+.q-item {
+  min-height: 48px !important;
+}
+
+/* Ensure readable font sizes on all devices */
+body {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Scrollable tables on mobile */
+.q-table__container {
+  overflow-x: auto;
+}
+
+/* Drawer width adjustments for phone */
+@media (max-width: 599px) {
+  .q-drawer {
+    width: 280px !important;
+  }
+
+  /* Stack KPI gauges vertically on phone */
+  .kpi-row .col-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+
+  /* Full-width cards on phone */
+  .q-card {
+    border-radius: 8px;
+  }
+
+  /* Bigger action buttons for gloves */
+  .action-btn-field {
+    min-height: 56px !important;
+    font-size: 16px !important;
+  }
+}
+
+/* Tablet adjustments */
+@media (min-width: 600px) and (max-width: 1023px) {
+  .q-drawer {
+    width: 260px !important;
+  }
+}
+
+/* Kanban horizontal scroll on smaller screens */
+.kanban-container {
+  overflow-x: auto;
+  flex-wrap: nowrap !important;
+}
+
+.kanban-container > .col {
+  min-width: 180px;
+  flex: 0 0 auto;
+}
+
+@media (min-width: 1200px) {
+  .kanban-container > .col {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}
+
+/* High contrast for variable lighting */
+.text-weight-bold {
+  font-weight: 700 !important;
+}
+
+/* WCAG AA contrast enhancements */
+.text-grey-6 {
+  color: #757575 !important; /* Ensures 4.6:1 contrast on white */
+}

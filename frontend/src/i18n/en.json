@@ -1,0 +1,1312 @@
+{
+  "app": {
+    "name": "Sentinel CMMS",
+    "subtitle": "Maintenance Management System"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "equipment": "Equipment",
+    "workOrders": "Work Orders",
+    "inventory": "Inventory",
+    "lubrication": "Lubrication",
+    "predictive": "Predictive",
+    "shutdowns": "Shutdowns",
+    "reports": "Reports",
+    "procedures": "Procedures",
+    "plans": "Plans",
+    "planning": "Planning",
+    "taxonomy": "Failure taxonomy",
+    "admin": "Administration",
+    "team": "Team",
+    "shifts": "Shifts",
+    "crew": "Crews",
+    "historyChecklist": "Checklist history",
+    "failureModesReport": "Failure modes",
+    "settings": "Settings"
+  },
+  "auth": {
+    "login": "Log In",
+    "logout": "Log Out",
+    "username": "Username",
+    "password": "Password",
+    "forgotPassword": "Forgot your password?",
+    "secureAccess": "Secure access for authorized personnel",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "loginError": "Unable to sign in"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "add": "Add",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "loading": "Loading...",
+    "noData": "No data",
+    "confirm": "Confirm",
+    "back": "Back",
+    "actions": "Actions",
+    "status": "Status",
+    "priority": "Priority",
+    "date": "Date",
+    "today": "Today",
+    "minutesShort": "min",
+    "estimatedShort": "est.",
+    "details": "Details",
+    "name": "Name",
+    "total": "Total",
+    "pending": "Pending",
+    "compliance": "Compliance",
+    "all": "All",
+    "unassigned": "Unassigned",
+    "noCostData": "No cost data",
+    "noResults": "No results",
+    "noComponents": "No components registered",
+    "noMeters": "No meters registered",
+    "noHistory": "No work order history",
+    "noChecklist": "No checklist procedure associated",
+    "of": "of",
+    "success": "Action completed",
+    "error": "Error",
+    "noTransitions": "No transitions recorded",
+    "saved": "Changes saved",
+    "created": "Created",
+    "deleted": "Deleted",
+    "saveError": "Save error",
+    "active": "Active",
+    "inactive": "Inactive",
+    "refresh": "Refresh",
+    "clearFilters": "Clear filters",
+    "upload": "Upload",
+    "noResultsFiltered": "No results with these filters",
+    "yes": "Yes",
+    "no": "No",
+    "showInactive": "Show inactive",
+    "deactivate": "Deactivate",
+    "reactivate": "Reactivate",
+    "description": "Description"
+  },
+  "status": {
+    "REQUESTED": "Requested",
+    "PLANNED": "Planned",
+    "SCHEDULED": "Scheduled",
+    "IN_PROGRESS": "In Progress",
+    "ON_HOLD": "On Hold",
+    "COMPLETED": "Completed",
+    "CLOSED": "Closed",
+    "RESCHEDULED": "Rescheduled",
+    "CANCELLED": "Cancelled"
+  },
+  "priority": {
+    "CRITICAL": "Critical",
+    "HIGH": "High",
+    "MEDIUM": "Medium",
+    "LOW": "Low"
+  },
+  "roles": {
+    "SUPERINTENDENT": "Superintendent",
+    "SUPERVISOR": "Supervisor",
+    "TECHNICIAN": "Technician",
+    "PLANNER": "Planner",
+    "VIEWER": "Viewer"
+  },
+  "equipment": {
+    "title": "Equipment",
+    "code": "Code",
+    "name": "Name",
+    "brand": "Brand",
+    "model": "Model",
+    "serialNumber": "Serial Number",
+    "status": "Status",
+    "criticality": "Criticality",
+    "area": "Area",
+    "division": "Division",
+    "description": "Description",
+    "operatingConditions": "Operating conditions",
+    "system": "System",
+    "qrCode": "QR Code",
+    "year": "Year",
+    "lastReading": "Last reading",
+    "failures": "Failures",
+    "itemsCount": "{count} equipment items",
+    "loadError": "Equipment information could not be loaded",
+    "A_CRITICAL": "A - Critical",
+    "B_IMPORTANT": "B - Important",
+    "C_GENERAL": "C - General",
+    "OPERATIONAL": "Operational",
+    "DEGRADED": "Degraded",
+    "OUT_OF_SERVICE": "Out of Service",
+    "DECOMMISSIONED": "Decommissioned",
+    "tabs": {
+      "info": "Info",
+      "components": "Components",
+      "meters": "Meters",
+      "predictive": "Predictive",
+      "scada": "SCADA",
+      "documents": "Documents",
+      "history": "WO History"
+    },
+    "documents": {
+      "hint": "Manuals, drawings, and certificates linked to this equipment.",
+      "upload": "Upload document",
+      "dialogTitle": "New document",
+      "dialogHint": "Upload manuals, drawings, or certificates. PDF, images, DWG/DXF and Office.",
+      "fields": {
+        "title": "Title",
+        "type": "Type",
+        "file": "File",
+        "maxSizeHint": "Max size: 25 MB"
+      },
+      "uploaded": "Document uploaded",
+      "deleted": "Document deleted",
+      "deleteTitle": "Delete document",
+      "deleteConfirm": "Delete document \"{title}\"? Reversible from the database.",
+      "fillRequired": "Fill in title and file",
+      "empty": "No documents yet"
+    }
+  },
+  "workOrder": {
+    "title": "Work Orders",
+    "number": "Number",
+    "description": "Description",
+    "assignedTo": "Assigned to",
+    "totalCount": "{count} work orders",
+    "loadError": "The work order could not be loaded",
+    "notAvailable": "The work order is not available right now",
+    "windowStart": "Window Start",
+    "windowEnd": "Window End",
+    "start": "Start",
+    "pause": "Pause",
+    "complete": "Complete",
+    "close": "Close",
+    "reschedule": "Reschedule",
+    "assign": "Assign",
+    "execute": "Execute",
+    "resume": "Resume",
+    "pauseReason": "Reason for pause:",
+    "pauseDialogTitle": "Pause work",
+    "executionTime": "Execution time",
+    "tabs": {
+      "details": "Details",
+      "checklist": "Checklist",
+      "timeline": "Timeline",
+      "info": "Info"
+    },
+    "details": {
+      "equipment": "Equipment",
+      "assignment": "Assignment",
+      "technician": "Technician",
+      "requestedBy": "Requested by",
+      "closedBy": "Closed by",
+      "executionWindow": "Execution window",
+      "startAt": "Start",
+      "idealAt": "Ideal",
+      "deadline": "Deadline",
+      "metrics": "Metrics",
+      "estimated": "Estimated",
+      "actual": "Actual",
+      "downtime": "Downtime",
+      "realStart": "Actual start",
+      "completedAt": "Completed",
+      "lastStatusUpdate": "Last status update",
+      "liveState": "Live state verified",
+      "cachedState": "Offline snapshot",
+      "failureAnalysis": "Failure analysis",
+      "failure": "Failure",
+      "cause": "Cause",
+      "remedy": "Remedy",
+      "safety": "Safety",
+      "description": "Description",
+      "estimatedTime": "Estimated time",
+      "notes": "Notes"
+    },
+    "loading": {
+      "start": "Starting work...",
+      "pause": "Pausing work...",
+      "complete": "Completing work...",
+      "close": "Closing work..."
+    },
+    "notifications": {
+      "started": "Work started",
+      "paused": "Work paused",
+      "completed": "Work completed",
+      "closed": "Work closed"
+    },
+    "form": {
+      "classificationSection": "Failure analysis",
+      "classificationRequired": "Corrective work orders require failure, cause and remedy codes before closing.",
+      "failureCode": "Failure mode",
+      "causeCode": "Root cause",
+      "remedyCode": "Applied remedy"
+    },
+    "completeDialog": {
+      "title": "Classify failure before completing",
+      "hint": "Pick the failure mode, root cause and applied remedy to feed the monthly Pareto analysis.",
+      "submit": "Complete work order",
+      "loadError": "Failed to load failure/cause/remedy catalogs."
+    }
+  },
+  "maintenance": {
+    "PM_TIME": "Time-based PM",
+    "PM_USAGE": "Usage-based PM",
+    "PM_CONDITION": "Condition-based PM",
+    "CM_PLANNED": "Planned Corrective",
+    "CM_EMERGENCY": "Emergency Corrective",
+    "PDM": "Predictive",
+    "IMPROVEMENT": "Improvement"
+  },
+  "inventory": {
+    "title": "Inventory",
+    "spareParts": "Spare Parts",
+    "stock": "Stock",
+    "minStock": "Min Stock",
+    "warehouse": "Warehouse",
+    "lowStockAlert": "Low Stock Alert",
+    "partNumber": "Part #",
+    "category": "Category",
+    "criticality": "Criticality",
+    "unitCost": "Unit Cost",
+    "partsCount": "{count} spare parts",
+    "loadError": "Inventory data could not be loaded"
+  },
+  "kpi": {
+    "availability": "Availability",
+    "mtbf": "MTBF",
+    "mtbfLong": "Mean time between failures",
+    "mttr": "MTTR",
+    "mttrLong": "Mean time to repair",
+    "oee": "OEE",
+    "compliance": "PM Compliance",
+    "backlog": "Backlog",
+    "unscheduled": "Unscheduled maintenance",
+    "unscheduledShort": "Unscheduled",
+    "equipmentCount": "Equipment under management",
+    "targetLabel": "Target"
+  },
+  "dashboard": {
+    "overdueWOs": "Overdue WOs",
+    "criticalWOs": "Critical & Overdue WOs",
+    "noCriticalWOs": "No critical WOs",
+    "divisions": "Divisions",
+    "divisionSemaphore": "Division Semaphore",
+    "topFailures": "Top 10 Equipment by Failures",
+    "noFailures": "No failures recorded",
+    "complianceTrend": "PM Compliance Trend (12 months)",
+    "woDistribution": "WO Distribution",
+    "divisionComparison": "Division Comparison",
+    "myTeam": "My Team",
+    "weekWOs": "This Week's WOs",
+    "overdue": "Overdue",
+    "toClose": "To close",
+    "working": "Working",
+    "available": "Available",
+    "noWOs": "No WOs",
+    "noWeekWOs": "No WOs scheduled this week",
+    "myTasksToday": "My Tasks Today",
+    "thisWeek": "This Week",
+    "pendingTasks": "Pending tasks",
+    "completedToday": "Completed today",
+    "noTasksToday": "No tasks scheduled for today",
+    "offlineSnapshot": "Showing locally cached data",
+    "pendingSyncNotice": "pending changes to sync",
+    "correctiveTotal": "Corrective/Total",
+    "tasks": "tasks",
+    "periods": {
+      "30": "30 days",
+      "90": "90 days",
+      "180": "180 days",
+      "365": "365 days"
+    }
+  },
+  "demo": {
+    "title": "Demo-ready industrial maintenance",
+    "subtitle": "Run work orders, predictive tasks, lubrication and shutdown planning from one operational platform.",
+    "loginHint": "Sign in by role to walk through an end-to-end operational demo",
+    "tags": {
+      "offline": "Offline-first",
+      "predictive": "Predictive",
+      "lubrication": "Lubrication",
+      "shutdowns": "Shutdowns"
+    },
+    "roles": {
+      "SUPERINTENDENT": {
+        "title": "Executive reliability and backlog view",
+        "caption": "Multi-division indicators to prioritize risk, availability and execution."
+      },
+      "SUPERVISOR": {
+        "title": "Tactical coordination for team and priorities",
+        "caption": "Operational tracking for assignment, due work and daily progress."
+      },
+      "TECHNICIAN": {
+        "title": "Field execution with context and traceability",
+        "caption": "Checklist, timing, safety and sync designed for real operations."
+      }
+    },
+    "highlights": {
+      "offline": {
+        "title": "Offline-first execution",
+        "caption": "Field teams keep working with queued sync, retries and conflict visibility."
+      },
+      "workOrders": {
+        "title": "Traceable work orders",
+        "caption": "Statuses, checklist evidence and execution windows in one controlled flow."
+      },
+      "predictive": {
+        "title": "Condition-based maintenance",
+        "caption": "Predictive routes, alerts and lubrication compliance to lift availability."
+      },
+      "shutdowns": {
+        "title": "Shutdown coordination",
+        "caption": "Cross-functional planning for critical windows and high-impact work."
+      }
+    }
+  },
+  "reports": {
+    "plan": "Plan",
+    "onTime": "On time",
+    "late": "Late",
+    "maintenanceType": "Maintenance type",
+    "totalHours": "Total Hours",
+    "costs": "Costs",
+    "laborByType": "Hours by Maintenance Type",
+    "costByEquipmentTop10": "Cost by Equipment (Top 10)",
+    "failureModes": {
+      "title": "Failure modes",
+      "subtitle": "Pareto of closed corrective work orders, by equipment and ISO 14224 category",
+      "dashboardTitle": "Top 5 failure modes (30 days)",
+      "dashboardSubtitle": "Frequency and mean MTTR over closed corrective WOs",
+      "openReport": "Open full report",
+      "paretoTitle": "Failure mode Pareto",
+      "tableTitle": "Detail by mode",
+      "byCategoryTitle": "By ISO 14224 category",
+      "byEquipmentTitle": "By equipment",
+      "exportCsv": "Export CSV",
+      "empty": "No data in the selected range",
+      "code": "Code",
+      "description": "Description",
+      "category": "Category",
+      "count": "WOs",
+      "share": "Share",
+      "cumulative": "Cumulative %",
+      "mttr": "MTTR",
+      "mtbf": "MTBF",
+      "topMode": "Dominant mode",
+      "equipment": "Equipment",
+      "equipmentCode": "Equipment code",
+      "equipmentName": "Name",
+      "correctiveWOs": "Corrective WOs",
+      "totalCorrective": "Total corrective WOs",
+      "classified": "Classified",
+      "classifiedHint": "With failure_code assigned",
+      "unclassified": "Unclassified",
+      "unclassifiedHint": "Closed WOs without failure code",
+      "inWindow": "Over the last {days} days",
+      "division": "Division",
+      "allDivisions": "All divisions",
+      "allEquipments": "All equipment",
+      "period": {
+        "label": "Period",
+        "7": "Last 7 days",
+        "30": "Last 30 days",
+        "90": "Last 90 days"
+      },
+      "categories": {
+        "MECHANICAL": "Mechanical",
+        "ELECTRICAL": "Electrical",
+        "INSTRUMENTATION": "Instrumentation",
+        "STRUCTURAL": "Structural",
+        "PROCESS": "Process",
+        "OTHER": "Other"
+      }
+    }
+  },
+  "oilAnalysis": {
+    "loadResults": "Load Results",
+    "resultsLoaded": "Results loaded",
+    "condition": "Condition",
+    "evaluatedCondition": "Evaluated condition",
+    "labValues": "Lab Values",
+    "submitResults": "Submit & Evaluate Results",
+    "ferrographyNotes": "Ferrography Notes",
+    "trends": "Oil Trends",
+    "sampleHistory": "Sample History",
+    "oilHours": "Oil hours",
+    "activeAlerts": "Active Alerts",
+    "charts": {
+      "viscosity40": "Viscosity @40°C",
+      "viscosity100": "Viscosity @100°C",
+      "water": "Water",
+      "iron": "Iron",
+      "copper": "Copper",
+      "chromium": "Chromium",
+      "aluminum": "Aluminum",
+      "lead": "Lead",
+      "tin": "Tin",
+      "silicon": "Silicon"
+    }
+  },
+  "sync": {
+    "online": "Online",
+    "offline": "Offline",
+    "syncing": "Syncing...",
+    "lastSync": "Last sync",
+    "lastSize": "Downloaded",
+    "delta": "incremental",
+    "noChanges": "No changes since last check",
+    "noChangesSince": "No changes · last check {minutes} min ago",
+    "pendingChanges": "Pending changes",
+    "syncNow": "Sync now",
+    "syncCompleted": "Sync completed",
+    "syncError": "Sync error",
+    "conflicts": "Conflicts",
+    "failed": "Failed",
+    "staleData": "Offline data is stale",
+    "issuesEmpty": "There are no pending sync issues",
+    "retry": "Retry",
+    "discard": "Discard",
+    "acceptLocal": "Keep local change",
+    "acceptServer": "Use server version",
+    "suggestedResolution": "Suggested resolution",
+    "activity": {
+      "queued": "Change saved for sync",
+      "uploadSuccess": "Change synchronized",
+      "uploadFailed": "Failed to synchronize change",
+      "conflictDetected": "Conflict detected",
+      "downloadCompleted": "Offline snapshot refreshed",
+      "syncCompleted": "Sync finished",
+      "conflictResolved": "Conflict resolved"
+    },
+    "entityTypes": {
+      "work_order_status": "work order status",
+      "checklist_response": "checklist response",
+      "meter_reading": "meter reading",
+      "lubrication_execution": "lubrication execution",
+      "predictive_reading": "predictive reading",
+      "ai_feedback": "AI feedback"
+    }
+  },
+  "provider": {
+    "title": "External Resources",
+    "provider": "Provider",
+    "specialty": "Specialty",
+    "contact": "Contact",
+    "reference": "Reference",
+    "requiresOEM": "Requires OEM"
+  },
+  "checklist": {
+    "steps": "steps",
+    "step": "Step",
+    "required": "Required",
+    "confirmStep": "Confirm Step",
+    "completed": "Completed",
+    "locked": "Locked",
+    "submitAll": "Submit Complete Checklist",
+    "dependencyPending": "Previous step pending completion",
+    "canGenerateWO": "Can generate WO",
+    "woDetected": "Finding Detected",
+    "woDetectedMessage": "A condition requiring attention was detected: \"{title}\". Do you want to generate a corrective work order?",
+    "generateWO": "Generate WO",
+    "woGenerated": "WO generated",
+    "acceptableRange": "Acceptable range",
+    "value": "Value",
+    "observations": "Observations",
+    "optionalNotes": "Additional notes (optional)",
+    "takePhoto": "Take Photo",
+    "photoCaptured": "Photo captured",
+    "stepSaveError": "Error saving step",
+    "submitting": "Submitting checklist...",
+    "submitted": "Checklist submitted successfully",
+    "ok": "OK",
+    "notOk": "NO",
+    "stepTypes": {
+      "CHECK": "Check",
+      "MEASUREMENT": "Measurement",
+      "TORQUE": "Torque",
+      "TEXT": "Text",
+      "SELECTION": "Selection",
+      "PHOTO": "Photo"
+    }
+  },
+  "shutdown": {
+    "title": "Planned Shutdowns",
+    "coordinator": "Coordinator",
+    "actual": "Actual",
+    "approve": "Approve Shutdown",
+    "approved": "Shutdown approved",
+    "gantt": "Gantt Chart",
+    "readiness": "Readiness",
+    "resources": "Resources",
+    "criticalPath": "Critical Path",
+    "normalTask": "Normal Task",
+    "readyToStart": "Shutdown ready for execution",
+    "notReady": "Shutdown NOT ready - pending items",
+    "upcoming": "Upcoming Planned Shutdowns"
+  },
+  "predictive": {
+    "title": "Predictive Maintenance",
+    "healthMatrix": "Equipment Health",
+    "alerts": "Predictive Alerts",
+    "criticalAlerts": "Critical Alerts",
+    "totalAlerts": "Total Alerts",
+    "monitoredEquipment": "Monitored Equipment",
+    "routes": "Routes",
+    "points": "points",
+    "trends": "Trends",
+    "every": "every",
+    "conditions": {
+      "NORMAL": "Normal",
+      "WATCH": "Watch",
+      "WARNING": "Warning",
+      "ALERT": "Alert",
+      "CRITICAL": "Critical"
+    },
+    "trendLabels": {
+      "INCREASING": "Increasing trend",
+      "DECREASING": "Decreasing trend",
+      "STABLE": "Stable",
+      "INSUFFICIENT_DATA": "Insufficient data"
+    },
+    "executions": {
+      "title": "Route executions",
+      "totalSuffix": "recorded executions",
+      "empty": "No route executions yet"
+    },
+    "points": {
+      "subtitle": "Predictive measurement points for this equipment",
+      "add": "New point",
+      "edit": "Edit point",
+      "empty": "No measurement points. Add one to start collecting readings.",
+      "code": "Code",
+      "name": "Name",
+      "technique": "Technique",
+      "parameter": "Parameter",
+      "unit": "Unit",
+      "alarmType": "Alarm type",
+      "alarmTypeUpper": "Upper limit (UPPER)",
+      "alarmTypeLower": "Lower limit (LOWER)",
+      "alarmTypeRange": "Symmetric range (RANGE)",
+      "frequency": "Frequency (days)",
+      "thresholds": "Thresholds",
+      "normalMin": "Normal min",
+      "normalMax": "Normal max",
+      "warningValue": "Warning",
+      "criticalValue": "Critical",
+      "warningLow": "Warning low",
+      "warningHigh": "Warning high",
+      "criticalLow": "Critical low",
+      "criticalHigh": "Critical high",
+      "rangeHint": "Define symmetric bounds: critical low < warning low < normal < warning high < critical high.",
+      "confirmDelete": "Deactivate point {code}?",
+      "validation": {
+        "orderingUpper": "For UPPER: normal min ≤ normal max < warning < critical.",
+        "orderingLower": "For LOWER: critical < warning < normal min ≤ normal max.",
+        "orderingRange": "For RANGE: critical low < warning low < normal min ≤ normal max < warning high < critical high."
+      }
+    },
+    "scada": {
+      "subtitle": "SCADA alarms configured for this equipment",
+      "add": "New alarm",
+      "edit": "Edit alarm",
+      "empty": "No SCADA alarms configured.",
+      "parameter": "Parameter",
+      "description": "Description",
+      "alarmType": "Type",
+      "alarmValue": "Alarm",
+      "tripValue": "Trip",
+      "unit": "Unit",
+      "source": "Source system",
+      "tagField": "SCADA tag",
+      "tagPlaceholder": "Pick a tag…",
+      "tagHint": "Select a tag configured for this equipment, or create one with the + button.",
+      "tagRequired": "Select or create a SCADA tag to configure the alarm.",
+      "newTag": "New tag",
+      "newTagHint": "SCADA tags are created at the company level and can be reused for future alarms.",
+      "newTagMissing": "Pick a SCADA system and type the tag name.",
+      "newTagCreated": "SCADA tag created and selected for the alarm.",
+      "confirmDelete": "Deactivate alarm {parameter}?"
+    }
+  },
+  "scada": {
+    "readings": {
+      "title": "Latest SCADA readings",
+      "empty": "No SCADA readings received for this equipment yet.",
+      "time": "Time",
+      "tag": "Tag",
+      "value": "Value",
+      "severity": "Severity",
+      "sparkline": "Trend — {tag}",
+      "noSparkline": "Pick a tag to see the trend.",
+      "chartAlarm": "Alarm",
+      "chartTrip": "Trip",
+      "activeAlertBanner": "Active SCADA alert ({count})"
+    }
+  },
+  "settings": {
+    "profile": "User Profile",
+    "role": "Role",
+    "company": "Company",
+    "language": "Language",
+    "offlineSync": "Offline Data & Sync",
+    "syncHealth": "Sync health",
+    "lastAttempt": "Last attempt",
+    "latestEvent": "Latest event",
+    "healthHealthy": "Healthy",
+    "healthAttention": "Needs attention",
+    "healthDegraded": "Degraded",
+    "healthOffline": "Offline",
+    "never": "Never",
+    "syncComplete": "Sync completed",
+    "syncError": "Sync error",
+    "uploaded": "uploaded",
+    "clearData": "Clear offline data",
+    "clearDataConfirm": "All offline stored data will be deleted. Continue?",
+    "dataCleared": "Offline data cleared",
+    "issueSummary": "Issue summary",
+    "recentActivity": "Recent sync activity",
+    "noRecentActivity": "There is no recent sync activity yet",
+    "retrySuccess": "Item requeued for synchronization",
+    "discardConfirm": "This pending local change will be discarded. Continue?",
+    "discarded": "Local change discarded",
+    "about": "About",
+    "version": "Version",
+    "modules": "Modules",
+    "modulesList": "Core, Lubrication, Predictive, Shutdowns, Oil Analysis",
+    "catalogs": {
+      "title": "Catalogs",
+      "subtitle": "Manage your company's shared catalogs.",
+      "openCatalog": "Open",
+      "predictiveTechniques": "Predictive techniques",
+      "predictiveTechniquesDesc": "Vibration, thermography, ultrasonic and other techniques used in predictive routes.",
+      "systemCategories": "System categories",
+      "systemCategoriesDesc": "Classification of equipment by system (crushing, electrical, hydraulic, etc.).",
+      "providers": "External providers",
+      "providersDesc": "Contractors and external services available for work orders and shutdowns.",
+      "scadaSources": "SCADA systems",
+      "scadaSourcesDesc": "SCADA / PLC / historian systems connected to the plant (Metso, ABB, Siemens, OPC-UA, Modbus).",
+      "scadaTags": "SCADA tags",
+      "scadaTagsDesc": "Master SCADA tag dictionary per equipment (tag name, source system, unit of measure)."
+    },
+    "uom": {
+      "title": "Units of measure (global catalog)",
+      "new": "New unit",
+      "edit": "Edit unit",
+      "code": "Code",
+      "symbol": "Symbol",
+      "name": "Name",
+      "category": "Category",
+      "countLabel": "units in the global catalog",
+      "dialogSubtitle": "Units are global — every company shares them. Use them to configure SCADA tags and predictive measurement points.",
+      "helpBanner": "This catalog is global: any change here applies to every company on the platform.",
+      "deactivateTitle": "Deactivate unit",
+      "deactivateConfirm": "Deactivate unit \"{name}\"? Existing tags and alarms keep the reference."
+    },
+    "scadaSource": {
+      "title": "SCADA systems",
+      "new": "New system",
+      "edit": "Edit system",
+      "code": "Code",
+      "name": "Name",
+      "vendor": "Vendor / Brand",
+      "protocol": "Protocol",
+      "host": "Host / IP",
+      "ports": "Ports",
+      "inputPort": "Input port",
+      "outputPort": "Output port",
+      "tagCount": "Tags",
+      "countLabel": "SCADA systems configured",
+      "dialogSubtitle": "Describe how the bridge connects to the SCADA / DCS / historian. Tags reference this system.",
+      "helpBanner": "These systems identify the plant's PLC / DCS / historians. SCADA tags are configured on top of one of them.",
+      "deactivateTitle": "Deactivate SCADA system",
+      "deactivateConfirm": "Deactivate \"{name}\"? Associated tags keep working, but this system will not appear in new forms."
+    },
+    "scadaTag": {
+      "title": "SCADA tags",
+      "new": "New tag",
+      "edit": "Edit tag",
+      "tagName": "Tag name",
+      "equipment": "Equipment",
+      "source": "SCADA system",
+      "measurementType": "Measurement type",
+      "unit": "Unit",
+      "alarmCount": "Alarms",
+      "countLabel": "SCADA tags configured",
+      "dialogSubtitle": "A tag is a master SCADA point bound to an equipment. Alarms reference these tags.",
+      "helpBanner": "Define SCADA tags per equipment here. The Superintendent can also create them on the fly from the alarm dialog.",
+      "deactivateTitle": "Deactivate tag",
+      "deactivateConfirm": "Deactivate tag \"{name}\"? Existing alarms keep the reference."
+    }
+  },
+  "lubrication": {
+    "title": "Lubrication",
+    "compliance": "Lubrication Compliance",
+    "routes": "Lubrication Routes",
+    "points": "points",
+    "point": "Point",
+    "frequency": {
+      "DAILY": "Daily",
+      "WEEKLY": "Weekly",
+      "BIWEEKLY": "Biweekly",
+      "MONTHLY": "Monthly",
+      "QUARTERLY": "Quarterly",
+      "YEARLY": "Yearly"
+    },
+    "overduePoints": "Overdue Points",
+    "totalPoints": "Total Points",
+    "oilAlerts": "Oil Alerts",
+    "oilAnalysis": "Oil Analysis",
+    "recentSamples": "Recent Samples",
+    "sampleNumber": "Sample #",
+    "overdue": "overdue",
+    "neverExecuted": "Never executed",
+    "lubricated": "Lubricated",
+    "skip": "Skip",
+    "equipmentRunning": "Equipment running",
+    "inaccessible": "Inaccessible",
+    "noLubricant": "No lubricant available",
+    "observations": "Observations",
+    "submitRoute": "Submit Complete Route",
+    "routeCompleted": "Route completed successfully",
+    "requiresStopped": "Requires equipment stopped",
+    "sampledAt": "Sampled at",
+    "oilHours": "Oil hours",
+    "equipmentHours": "Equipment hours",
+    "labResults": "Lab Results",
+    "recommendedAction": "Recommended Action",
+    "actionTaken": "Action Taken"
+  },
+  "ppe": {
+    "HELMET": "Helmet",
+    "GLOVES": "Gloves",
+    "HARNESS": "Harness",
+    "GOGGLES": "Safety goggles",
+    "RESPIRATOR": "Respirator",
+    "EARPLUGS": "Earplugs",
+    "BOOTS": "Safety boots",
+    "COVERALL": "Coverall"
+  },
+  "permits": {
+    "HOT_WORK": "Hot work",
+    "CONFINED_SPACE": "Confined space",
+    "HEIGHT": "Work at height",
+    "LOCKOUT_TAGOUT": "Lockout/Tagout (LOTO)"
+  },
+  "ai": {
+    "assistant": "AI Assistant",
+    "placeholder": "Type a command or question...",
+    "listening": "Listening...",
+    "feedback": "Correct AI",
+    "feedbackPrompt": "Describe the correction or expected action.",
+    "feedbackSaved": "Thanks, the correction was saved to improve the classifier.",
+    "welcome": "Hi! I'm your maintenance assistant. Say **\"help\"** to see what I can do.",
+    "genericError": "An error occurred while processing your message. Please try again.",
+    "taskStarted": "Task started successfully.",
+    "taskStartError": "Error starting the task.",
+    "taskPaused": "Task paused: {reason}",
+    "taskPauseError": "Error pausing the task.",
+    "taskCompleted": "Task completed successfully.",
+    "taskCompleteError": "Error completing the task.",
+    "checklistCompleted": "Checklist step marked as completed.",
+    "checklistError": "Error completing the step.",
+    "readingRecorded": "Reading of {value} recorded.",
+    "readingError": "Error recording the reading.",
+    "reportRegistered": "Report saved. A corrective work order will be created when you sync.",
+    "voiceUnsupported": "Voice recognition is not available in this browser.",
+    "engine": {
+      "noTasksPending": "You have no pending tasks.",
+      "pendingTasksSummary": "You have **{count} pending tasks**:",
+      "groups": {
+        "inProgress": "In progress ({count})",
+        "scheduled": "Scheduled ({count})",
+        "onHold": "On hold ({count})",
+        "planned": "Planned ({count})"
+      },
+      "taskNotFound": "I couldn't find the task. Try the equipment code (e.g. CH-001) or the work order number.",
+      "taskReferenceMissing": "I couldn't find the task. Specify the equipment or work order number.",
+      "checklistProgress": "Checklist: {completed}/{total} steps completed",
+      "nextSteps": "Next steps:",
+      "stepNumber": "Step {order}: {description}",
+      "taskStatusBlocked": "Work order {number} is in \"{status}\" status and cannot be started.",
+      "startConfirm": "Do you want to start **{number}** on {equipment}?",
+      "noTaskInProgress": "You don't have any task in progress.",
+      "taskNoChecklist": "This task has no checklist.",
+      "allStepsComplete": "All checklist steps are already completed.",
+      "confirmCompleteStep": "Step {order}: \"{description}\" — Mark it as completed?",
+      "noTaskToPause": "You don't have any task in progress to pause.",
+      "pauseConfirm": "Pause **{number}** ({equipment})? Select the reason:",
+      "pauseReasons": {
+        "noSparePart": "Missing spare part",
+        "safetyCondition": "Safety condition",
+        "shiftEnd": "End of shift",
+        "otherReason": "Other reason"
+      },
+      "noTaskToComplete": "I couldn't find a task in progress to complete.",
+      "missingRequiredSteps": "There are **{count}** required checklist steps missing before completing {number}.",
+      "completeConfirm": "Complete **{number}** ({equipment})?",
+      "readingValueMissing": "I couldn't extract the value. Try something like \"meter reads 4523 hours\".",
+      "readingConfirmCurrent": "Record a reading of **{value}** for {equipment}?",
+      "readingConfirm": "Record a reading of **{value}** for {name} ({code})?",
+      "currentEquipment": "the current equipment",
+      "equipmentCodeRequired": "I couldn't find the equipment. Specify the code (e.g. CH-001).",
+      "reportIssueWithEquipment": "A problem report will be created for **{name}** ({code}). Detail: \"{detail}\"",
+      "reportIssueGeneric": "A problem report will be created. If possible, specify the equipment. Detail: \"{detail}\"",
+      "equipmentNotFound": "I couldn't find the equipment. Use the code (e.g. CH-001) or the name.",
+      "noLubricationRoutes": "No lubrication routes are available offline. Sync first.",
+      "lubricationRoutesSummary": "You have **{count} lubrication routes**:",
+      "oilSpecifyEquipment": "Specify the equipment (e.g. \"oil on CH-001\").",
+      "oilNoAlerts": "The oil for **{code}** ({name}) has no active alerts. Normal condition.",
+      "oilAlertsSummary": "**{code}** has {count} oil alert(s):",
+      "healthSpecifyEquipment": "Specify the equipment (e.g. \"health of CH-001\").",
+      "healthNoPoints": "**{code}** has no predictive monitoring points stored offline.",
+      "healthSummary": "**{code}** — {name}\n{count} predictive monitoring points:",
+      "noReading": "No reading",
+      "noShutdowns": "There are no upcoming scheduled shutdowns available offline.",
+      "shutdownsSummary": "**{count} scheduled shutdown(s)**:",
+      "helpText": "I can help with:\n\n- **\"My tasks\"** — View pending tasks\n- **\"Details for CH-001\"** — Task or equipment info\n- **\"Start the generator task\"** — Begin a job\n- **\"I already checked the bolts\"** — Mark a checklist step\n- **\"Pause task\"** — Pause for missing spare parts, etc.\n- **\"I finished the generator\"** — Complete a task\n- **\"Meter reads 4523 hours\"** — Record a reading\n- **\"The generator has an oil leak\"** — Report a problem\n- **\"Equipment info CH-001\"** — View equipment data\n- **\"My lubrication route\"** — View lubrication routes\n- **\"How is the oil on CH-001?\"** — Oil condition\n- **\"Health of the SAG mill\"** — Predictive status\n- **\"Next scheduled shutdown\"** — Shutdown info",
+      "emptyPrompt": "Type a command or question. Say \"help\" to see available options.",
+      "unknownCommand": "I didn't understand the command. Try \"my tasks\", \"help\", or specify an equipment.",
+      "unavailable": "Function not available.",
+      "actions": {
+        "viewItem": "Open {value}",
+        "viewDetail": "View details",
+        "viewFirst": "View details first",
+        "goToChecklist": "Go to checklist",
+        "completeNow": "Yes, complete",
+        "startNow": "Yes, start",
+        "recordNow": "Yes, record",
+        "confirmReport": "Confirm report",
+        "viewFullDetail": "View full details",
+        "viewTrends": "View trends",
+        "help": "View help"
+      }
+    }
+  },
+  "mining": {
+    "profile": {
+      "MINING_CRUSHING": "Crushing plant",
+      "MINING_GRINDING": "Grinding plant",
+      "MINING_GENERAL": "General mining site",
+      "OTHER": "Other"
+    },
+    "crushing": {
+      "title": "Crushing Plant",
+      "subtitle": "Mechanical availability, MTBF and PM plan compliance",
+      "primary": "Primary crushing",
+      "secondary": "Secondary crushing",
+      "tertiary": "Tertiary crushing",
+      "breakdown": "Primary crushing · Secondary crushing · Tertiary crushing"
+    },
+    "equipmentTypes": {
+      "primaryCrusher": "Primary gyratory crusher",
+      "coneCrusher": "Cone crusher",
+      "vibratingScreen": "Vibrating screen",
+      "conveyor": "Conveyor belt",
+      "apronFeeder": "Apron feeder",
+      "hydraulicSystem": "Hydraulic system",
+      "lubricationSystem": "Centralized lubrication system"
+    },
+    "failureModes": {
+      "linerWear": "Liner wear",
+      "highVibration": "High vibration",
+      "oilOverheat": "Oil overheating",
+      "lowOilPressure": "Low oil pressure",
+      "metalParticles": "Metal particles in oil",
+      "bowlDrift": "Bowl drift (CSS opens by itself)",
+      "trapNotReleasing": "Tramp release not working",
+      "dustSealLeak": "Dust seal leak"
+    },
+    "kpiTargets": {
+      "availability": "≥ 92%",
+      "mtbf": "> 720 h",
+      "mttr": "< 4 h",
+      "compliance": "≥ 95%",
+      "unscheduled": "< 15%"
+    },
+    "units": {
+      "tph": "t/h",
+      "tons": "t",
+      "vibrationRms": "mm/s RMS",
+      "iso10816": "ISO 10816-3",
+      "css": "CSS"
+    }
+  },
+  "water": {
+    "utility": {
+      "title": "Water Operations",
+      "subtitle": "Drinking water production, distribution and treatment plants",
+      "breakdown": "Production · Distribution · Sanitation"
+    },
+    "kpiTargets": {
+      "mtbf": "> 720 h",
+      "mttr": "< 4 h",
+      "unscheduled": "< 15%"
+    }
+  },
+  "facility": {
+    "title": "Facility Management",
+    "subtitle": "Chiller availability, elevator response time, fire system and backup power readiness",
+    "breakdown": "HVAC · Elevators · Fire system · Backup power",
+    "kpiTargets": {
+      "mtbf": "> 2,000 h (critical chillers)",
+      "mttr": "< 2 h (elevators)",
+      "unscheduled": "< 10%"
+    }
+  },
+  "industry": {
+    "WATER_UTILITY": "Water utility",
+    "WATER_SANITATION": "Water & sanitation",
+    "FACILITY_MANAGEMENT": "Facility management"
+  },
+  "oilThresholds": {
+    "title": "Oil analysis thresholds",
+    "manage": "Manage thresholds",
+    "empty": "No thresholds configured for this lubricant.",
+    "addRow": "New threshold",
+    "editRow": "Edit threshold",
+    "created": "Threshold created",
+    "updated": "Threshold updated",
+    "removed": "Threshold removed",
+    "saveError": "Failed to save threshold",
+    "removeTitle": "Remove threshold",
+    "removeConfirm": "Remove the {parameter} threshold?",
+    "columns": {
+      "parameter": "Parameter",
+      "criticalMin": "Critical min",
+      "warningMin": "Warning min",
+      "warningMax": "Warning max",
+      "criticalMax": "Critical max",
+      "unit": "Unit"
+    },
+    "validation": {
+      "unitRequired": "Parameter and unit are required.",
+      "atLeastOne": "At least one threshold (warning or critical) must be set.",
+      "ordering": "Thresholds must follow: Critical min ≤ Warning min ≤ Warning max ≤ Critical max."
+    },
+    "params": {
+      "VISCOSITY_40": "Viscosity @40°C",
+      "VISCOSITY_100": "Viscosity @100°C",
+      "TAN": "Total Acid Number (TAN)",
+      "TBN": "Total Base Number (TBN)",
+      "WATER": "Water content",
+      "ISO_CLEANLINESS": "ISO cleanliness",
+      "FE": "Iron (Fe)",
+      "CU": "Copper (Cu)",
+      "CR": "Chromium (Cr)",
+      "AL": "Aluminum (Al)",
+      "SI": "Silicon (Si)"
+    }
+  },
+  "history": {
+    "checklist": {
+      "title": "Checklist History",
+      "totalSuffix": "recorded responses",
+      "openWo": "Open work order",
+      "columns": {
+        "completedAt": "Completed",
+        "workOrder": "WO",
+        "equipment": "Equipment",
+        "step": "Step",
+        "value": "Value",
+        "inSpec": "In spec",
+        "technician": "Technician"
+      },
+      "filters": {
+        "equipment": "Equipment",
+        "dateFrom": "From",
+        "dateTo": "To",
+        "inSpec": "In spec",
+        "inSpecYes": "In spec only",
+        "inSpecNo": "Out of spec only"
+      }
+    }
+  },
+  "team": {
+    "title": "Team",
+    "includeInactive": "Show inactive",
+    "inviteButton": "Invite member",
+    "countLabel": "{count} users in your company",
+    "yes": "Yes",
+    "no": "No",
+    "columns": {
+      "username": "Username",
+      "fullName": "Name",
+      "email": "Email",
+      "role": "Role",
+      "division": "Division",
+      "additionalDivisions": "Other divisions",
+      "isActive": "Active"
+    },
+    "tooltips": {
+      "changeRole": "Change role",
+      "edit": "Edit",
+      "deactivate": "Deactivate",
+      "reactivate": "Reactivate"
+    },
+    "dialog": {
+      "createTitle": "Invite member",
+      "editTitle": "Edit user",
+      "scopeHint": "The user will be created inside your company. You cannot grant the PLATFORM_ADMIN role."
+    },
+    "form": {
+      "usernameRequired": "Username *",
+      "email": "Email",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "passwordRequired": "Password *",
+      "passwordOptional": "New password (optional)",
+      "roleRequired": "Role *",
+      "division": "Division",
+      "employeeCode": "Employee code",
+      "phone": "Phone",
+      "isFieldWorker": "Field worker",
+      "isActive": "Active"
+    },
+    "notify": {
+      "created": "User created",
+      "updated": "User updated",
+      "deactivated": "User deactivated",
+      "reactivated": "User reactivated",
+      "selfDeactivateBlocked": "You cannot deactivate your own user.",
+      "roleUpdated": "Role updated to {role}"
+    },
+    "roleDialog": {
+      "title": "Change role",
+      "currentRole": "Current role of {username}: {role}"
+    },
+    "deactivateDialog": {
+      "title": "Deactivate user",
+      "message": "Deactivate \"{username}\"? The user is not deleted but can no longer sign in."
+    },
+    "errors": {
+      "unexpected": "Unexpected error"
+    },
+    "additionalDivisions": {
+      "title": "Additional divisions",
+      "addButton": "Add division",
+      "loading": "Loading memberships…",
+      "empty": "No additional divisions. The user only operates in their primary division.",
+      "permanent": "Permanent membership",
+      "range": "Valid from {from} to {to}",
+      "fromOnly": "Valid from {from}",
+      "untilOnly": "Valid until {to}",
+      "grantedBy": "Granted by {username}",
+      "removeTooltip": "Remove membership",
+      "notify": {
+        "added": "Division linked",
+        "removed": "Membership removed"
+      },
+      "removeDialog": {
+        "title": "Remove membership",
+        "message": "Remove the membership with \"{name}\"? The user will no longer operate there."
+      },
+      "addDialog": {
+        "title": "Link new division",
+        "division": "Division *",
+        "alwaysValid": "Always valid (no expiry)",
+        "validFrom": "Valid from",
+        "validUntil": "Valid until",
+        "notes": "Notes (coverage, reason, etc.)"
+      },
+      "errors": {
+        "unexpected": "Unexpected error managing memberships."
+      }
+    },
+    "additionalRoles": {
+      "title": "Additional roles",
+      "addButton": "Add role",
+      "loading": "Loading roles…",
+      "empty": "No additional roles. The user only has their primary role.",
+      "permanent": "Permanent role",
+      "range": "Valid from {from} to {to}",
+      "fromOnly": "Valid from {from}",
+      "untilOnly": "Valid until {to}",
+      "grantedBy": "Granted by {username}",
+      "removeTooltip": "Revoke role",
+      "notify": {
+        "added": "Additional role granted",
+        "removed": "Additional role revoked"
+      },
+      "removeDialog": {
+        "title": "Revoke role",
+        "message": "Revoke the role \"{role}\"? It will remain valid until today and disappear from the user starting tomorrow."
+      },
+      "addDialog": {
+        "title": "Grant additional role",
+        "role": "Role *",
+        "alwaysValid": "Always valid (no expiry)",
+        "validFrom": "Valid from",
+        "validUntil": "Valid until",
+        "notes": "Notes (coverage, reason, etc.)"
+      },
+      "errors": {
+        "unexpected": "Unexpected error managing additional roles."
+      }
+    }
+  },
+  "shifts": {
+    "title": "Shifts",
+    "includeInactive": "Show inactive",
+    "newButton": "New shift",
+    "countLabel": "{count} shifts in your company",
+    "yes": "Yes",
+    "no": "No",
+    "columns": {
+      "name": "Shift",
+      "division": "Division",
+      "start": "Start",
+      "end": "End",
+      "pattern": "Pattern",
+      "active": "Active"
+    },
+    "tooltips": {
+      "edit": "Edit",
+      "deactivate": "Deactivate",
+      "reactivate": "Reactivate"
+    },
+    "dialog": {
+      "createTitle": "New shift",
+      "editTitle": "Edit shift",
+      "hint": "Define schedule and pattern (days on × days off) for a division in your company."
+    },
+    "form": {
+      "nameRequired": "Name *",
+      "divisionRequired": "Division *",
+      "startTimeRequired": "Start time *",
+      "endTimeRequired": "End time *",
+      "daysOnRequired": "Days on *",
+      "daysOffRequired": "Days off *",
+      "isActive": "Active"
+    },
+    "notify": {
+      "created": "Shift created",
+      "updated": "Shift updated",
+      "deactivated": "Shift deactivated",
+      "reactivated": "Shift reactivated"
+    },
+    "deactivateDialog": {
+      "title": "Deactivate shift",
+      "message": "Deactivate \"{name}\"? The shift will not be available for new crews but the history is kept."
+    },
+    "errors": {
+      "unexpected": "Unexpected error"
+    }
+  },
+  "crew": {
+    "title": "Crews",
+    "reload": "Reload",
+    "matrix": {
+      "title": "Shift × supervisor matrix",
+      "hint": "Click a cell to assign a technician.",
+      "axisLabel": "Shift ↓ / Supervisor →",
+      "noSupervisor": "No supervisor",
+      "noShifts": "No active shifts. Create shifts on the \"Shifts\" page.",
+      "addHint": "+ Assign"
+    },
+    "pool": {
+      "title": "Technician pool",
+      "count": "{count} without active crew",
+      "allAssigned": "All active technicians have a crew."
+    },
+    "dialog": {
+      "title": "Assign technician to crew",
+      "technicianRequired": "Technician *",
+      "startDateRequired": "Start date *",
+      "notes": "Notes",
+      "assignButton": "Assign",
+      "noPoolHint": "No technicians available in the pool."
+    },
+    "notify": {
+      "selectTechnician": "Select a technician.",
+      "assigned": "Crew assigned",
+      "terminated": "Assignment terminated"
+    },
+    "terminateDialog": {
+      "title": "Terminate assignment",
+      "message": "Terminate the assignment of {name}? Today's date will be recorded as end date."
+    },
+    "errors": {
+      "unexpected": "Unexpected error"
+    }
+  },
+  "admin": {
+    "scada": {
+      "banner": "Configure the SCADA systems and tags for this tenant here. Changes only affect this tenant.",
+      "sourcesTab": "Systems",
+      "tagsTab": "Tags"
+    }
+  },
+  "procedure": {
+    "usage": {
+      "title": "Plan usage",
+      "empty": "This procedure is not linked to any plan yet.",
+      "usedInPlans": "Used in {count} plan | Used in {count} plans",
+      "openPlan": "Open plan"
+    },
+    "duplicate": {
+      "button": "Duplicate",
+      "dialogTitle": "Duplicate procedure",
+      "nameLabel": "Name of the new procedure",
+      "nameHint": "Minimum 3 characters. Must be unique within your company.",
+      "confirm": "Duplicate",
+      "cancel": "Cancel",
+      "success": "Procedure duplicated successfully",
+      "errorDuplicateName": "A procedure with that name already exists in your company.",
+      "errorGeneric": "Could not duplicate the procedure."
+    },
+    "attach": {
+      "button": "Attach to a plan",
+      "dialogTitle": "Attach to a plan",
+      "searchLabel": "Plan",
+      "searchPlaceholder": "Search plan...",
+      "searchHint": "Type at least 2 characters",
+      "noResults": "No results",
+      "orderLabel": "Order",
+      "orderHint": "Auto: last + 1",
+      "frequencyLabel": "Frequency (days)",
+      "frequencyHint": "Use plan frequency",
+      "confirm": "Attach",
+      "cancel": "Cancel",
+      "success": "Procedure attached to the plan",
+      "alreadyAttached": "This procedure was already attached to that plan",
+      "errorGeneric": "Could not attach the procedure to the plan."
+    }
+  },
+  "plan": {
+    "procedures": {
+      "title": "Attached procedures",
+      "empty": "This plan has no procedures attached yet.",
+      "add": "Add procedure",
+      "dialogTitle": "Add procedure to plan",
+      "searchLabel": "Procedure",
+      "searchPlaceholder": "Search procedure...",
+      "searchHint": "Type at least 2 characters",
+      "noResults": "No results",
+      "orderLabel": "Order",
+      "orderHint": "Auto: last + 1",
+      "frequencyLabel": "Frequency (days)",
+      "frequencyHint": "Use plan frequency",
+      "noUsage": "Not used in any plan yet",
+      "usedIn": "Used in",
+      "more": "more",
+      "minutesShort": "min",
+      "daysShort": "days",
+      "detach": "Remove from plan",
+      "detachConfirmTitle": "Remove procedure",
+      "detachConfirmMessage": "Remove this procedure from the plan?",
+      "detachSuccess": "Procedure removed from the plan",
+      "detachError": "Could not remove the procedure.",
+      "addSuccess": "Procedure added to the plan",
+      "addError": "Could not add the procedure to the plan.",
+      "alreadyAttached": "This procedure was already attached to the plan",
+      "columnOrder": "Order",
+      "columnName": "Procedure",
+      "columnDuration": "Duration",
+      "columnFrequency": "Frequency",
+      "columnActions": "Actions",
+      "frequencyDefault": "—"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Django
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+locale/
+
+# Environment
+.env
+.env.*
+!.env.example
+*.local
+.venv
+env/
+venv/
+
+# Local security and cert material
+secret-security.md
+*.pem
+*.key
+*.crt
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# Coverage
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Database dumps and backups (never commit these)
+*.sql
+*.dump
+*.bak
+backups/
+backup_*.sql
+
+# Local Claude Code settings
+.claude/settings.local.json
+.claude/settings.json
+
+# Local/private docs (deploy notes, end-user manuals)
+docs/DEPLOY-GCP.md
+docs/MANUAL-FOR-DUMMIES-*.md
+docs/GUIONES-VIDEOS-DEMO.md
+
+# Demo video recordings (Playwright record_video output, regenerable)
+docs/manual-video/
+
+# Per-tenant dumps (output de scripts/dump_company.py — regenerables)
+*_fixture.json
+dump_stderr.txt
