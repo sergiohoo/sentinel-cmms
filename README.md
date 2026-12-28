@@ -73,4 +73,6 @@ cd frontend && npm ci && npm test
 
 ## License
 
-[MIT](LICENSE)
+Source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+
+You may use, study, modify and share this code for noncommercial purposes. Commercial use requires a separate license from the author: contact [@sergiohoo](https://github.com/sergiohoo).
